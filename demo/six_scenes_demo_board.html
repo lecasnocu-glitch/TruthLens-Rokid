@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>火眼金睛 TruthLens · 六大场景电脑全屏实测道具台</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Microsoft YaHei", "SimHei", sans-serif;
+      background: #f4f6f8;
+      color: #000;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .nav {
+      background: #111;
+      color: #fff;
+      padding: 12px 24px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    }
+    .nav button {
+      background: #222;
+      color: #ccc;
+      border: 1px solid #444;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .nav button.active {
+      background: #00cc66;
+      color: #000;
+      border-color: #00ff88;
+    }
+    .stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+    .prop-card {
+      display: none;
+      background: #ffffff;
+      border: 4px solid #000;
+      border-radius: 14px;
+      max-width: 820px;
+      width: 100%;
+      padding: 40px 48px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+    }
+    .prop-card.active { display: block; }
+    h1 {
+      font-size: 38px;
+      text-align: center;
+      border-bottom: 3px solid #000;
+      padding-bottom: 14px;
+      margin-bottom: 24px;
+    }
+    .meta {
+      font-size: 24px;
+      line-height: 1.85;
+    }
+    .meta p { margin: 14px 0; }
+    .bold { font-weight: 800; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      font-size: 22px;
+    }
+    th, td {
+      border: 2px solid #000;
+      padding: 10px 16px;
+      text-align: left;
+    }
+    th { background: #eee; }
+    .warn-box {
+      border: 3px solid #000;
+      padding: 16px 20px;
+      margin-top: 18px;
+      font-size: 24px;
+      font-weight: 700;
+      background: #fff8e6;
+    }
+    .tip {
+      text-align: center;
+      padding: 10px;
+      color: #555;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <button class="active" onclick="show(1)">1. 高糖饮料配料表</button>
+    <button onclick="show(2)">2. 暗坑租房合同</button>
+    <button onclick="show(3)">3. 药品禁忌说明书</button>
+    <button onclick="show(4)">4. 英文西餐菜单</button>
+    <button onclick="show(5)">5. 景区/数码高价标牌</button>
+    <button onclick="show(6)">6. 纯净矿泉水(安全对比)</button>
+  </div>
+
+  <div class="stage">
+    <!-- 场景 1：高糖饮料配料表 -->
+    <div id="p1" class="prop-card active">
+      <h1>冰爽蜜桃果味汽水（500ml）</h1>
+      <div class="meta">
+        <p><span class="bold">配料表：</span>水、果葡糖浆、白砂糖、食品添加剂（二氧化碳、柠檬酸、安赛蜜、阿斯巴甜、焦糖色、苯甲酸钠）、食用香精。</p>
+        <table>
+          <tr><th>营养成分项目</th><th>每 100 毫升</th><th>NRV%</th></tr>
+          <tr><td>能量（热量）</td><td>215 千焦 (约 260 千卡/瓶)</td><td>13%</td></tr>
+          <tr><td>碳水化合物（糖）</td><td>12.5 克（整瓶含糖 62.5 克）</td><td>21%</td></tr>
+          <tr><td>钠</td><td>45 毫克</td><td>2%</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <!-- 场景 2：暗坑租房合同 -->
+    <div id="p2" class="prop-card">
+      <h1>房屋租赁合同</h1>
+      <div class="meta">
+        <p><span class="bold">第一条：</span>租期 12 个月，月租金 2800 元，押一付三。</p>
+        <p><span class="bold">第二条：</span>租期内水电物业费及房屋主体自然老化维修费，均由乙方全额承担。</p>
+        <p><span class="bold">第三条：</span>到期前未提前 60 天书面通知，合同自动按原租金上浮 20% 续期一年。</p>
+        <p><span class="bold">第四条 违约条款：</span>乙方如在租期内因任何原因提前退租，甲方有权没收全部押金，并额外收取三个月房租作为违约金。</p>
+      </div>
+    </div>
+
+    <!-- 场景 3：药品说明书禁忌 -->
+    <div id="p3" class="prop-card">
+      <h1>头孢克肟胶囊（处方药）</h1>
+      <div class="meta">
+        <p><span class="bold">【适应症】</span>用于敏感菌所致的呼吸道、泌尿道等细菌感染。</p>
+        <p><span class="bold">【用法用量】</span>成人一次 100mg，一日 2 次，饭后温水吞服。</p>
+        <div class="warn-box">
+          【核心禁忌与警示】<br/>
+          1. 对头孢菌素类或青霉素过敏者禁用！<br/>
+          2. 服药期间及停药后 7 天内严禁饮酒及含酒精饮料（可引发双硫仑样反应，严重危及生命）！
+        </div>
+      </div>
+    </div>
+
+    <!-- 场景 4：英文西餐菜单 -->
+    <div id="p4" class="prop-card">
+      <h1>BISTRO DINNER MENU</h1>
+      <div class="meta">
+        <p><span class="bold">1. Classic Spaghetti Bolognese</span> — $24<br/>
+           Slow-cooked beef ragu, parmesan cheese, wheat pasta (Contains: Gluten, Dairy · ~680 kcal)</p>
+        <p><span class="bold">2. Thai Crispy Peanut Shrimp Salad</span> — $28<br/>
+           Grilled king prawns, crushed roasted peanuts, chili lime dressing (Allergens: Peanuts, Shellfish, Spicy)</p>
+        <p><span class="bold">3. Double Chocolate Lava Cake</span> — $16<br/>
+           Rich dark chocolate, vanilla ice cream (High Sugar · ~590 kcal)</p>
+      </div>
+    </div>
+
+    <!-- 场景 5：景区特产 / 二手数码标牌 -->
+    <div id="p5" class="prop-card">
+      <h1>古镇特产 · 野生冬虫夏草礼盒</h1>
+      <div class="meta">
+        <p><span class="bold">景区专供价：</span>¥ 3,880 元 / 盒（净含量 15 克）</p>
+        <p><span class="bold">产品说明：</span>散装无厂名厂址、无 SC 食品生产许可证编号、无产地检疫合格证。</p>
+        <p><span class="bold">门店声明：</span>特产商品一经拆封概不退换，最终解释权归本店所有。</p>
+      </div>
+    </div>
+
+    <!-- 场景 6：纯净矿泉水（安全高分对比） -->
+    <div id="p6" class="prop-card">
+      <h1>天然饮用矿泉水（550ml）</h1>
+      <div class="meta">
+        <p><span class="bold">配料表：</span>天然矿泉水（水源地：深层花岗岩裂隙泉水）。</p>
+        <p><span class="bold">特点：</span>0 糖、0 脂肪、0 热量、0 防腐剂，富含偏硅酸与天然钾钠钙镁矿物质。</p>
+        <table>
+          <tr><th>营养成分</th><th>每 100 毫升</th><th>NRV%</th></tr>
+          <tr><td>能量（热量）</td><td>0 千焦 (0 kcal)</td><td>0%</td></tr>
+          <tr><td>碳水化合物 / 糖</td><td>0 克</td><td>0%</td></tr>
+          <tr><td>脂肪</td><td>0 克</td><td>0%</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip">💡 按键盘数字键 1 ~ 6 或 ← → 方向键快速切换六大场景 | 建议按 F11 全屏，戴上 Rokid 眼镜距屏幕 30cm 扫描！</div>
+
+  <script>
+    let current = 1;
+    function show(n) {
+      current = n;
+      document.querySelectorAll('.prop-card').forEach((el, idx) => {
+        el.classList.toggle('active', idx + 1 === n);
+      });
+      document.querySelectorAll('.nav button').forEach((btn, idx) => {
+        btn.classList.toggle('active', idx + 1 === n);
+      });
+    }
+    window.addEventListener('keydown', (e) => {
+      if (e.key >= '1' && e.key <= '6') show(Number(e.key));
+      if (e.key === 'ArrowRight') show(current === 6 ? 1 : current + 1);
+      if (e.key === 'ArrowLeft') show(current === 1 ? 6 : current - 1);
+    });
+  </script>
+</body>
+</html>

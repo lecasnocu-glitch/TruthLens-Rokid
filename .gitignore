@@ -1,0 +1,17 @@
+node_modules/
+.env
+*.log
+start_backend.bat
+test_gemini_key.bat
+fix_firewall.bat
+start_https_tunnel.bat
+/01_*
+/02_*
+/03_*
+/04_*
+/05_*
+/06_*
+/07_*
+/08_*
+/videos/
+/火眼金睛_*
